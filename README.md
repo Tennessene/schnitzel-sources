@@ -5,9 +5,8 @@ Wine engine build uses, kept so the engine can still be rebuilt if an original d
 disappears or changes.
 
 - Every file is in the release [`sources`](https://github.com/Tennessene/schnitzel-sources/releases/tag/sources),
-  byte for byte identical to the file pinned in Schnitzel's
-  [`engines/inputs.json`](https://github.com/Tennessene/schnitzel/blob/main/engines/inputs.json)
-  (name, size and SHA-256). Files pinned elsewhere in Schnitzel's `engines/` folder are kept here
+  byte for byte identical to the file pinned in `engines/inputs.json` in the
+  [Schnitzel repository](https://github.com/Tennessene/schnitzel) (name, size and SHA-256). Files pinned elsewhere in Schnitzel's `engines/` folder are kept here
   the same way.
 - Schnitzel's build downloads each file from its original source first and falls back to this
   mirror; either way the SHA-256 must match the pin, so this mirror can't change what is built.
