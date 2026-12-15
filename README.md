@@ -10,6 +10,10 @@ disappears or changes.
   the same way.
 - Schnitzel's build downloads each file from its original source first and falls back to this
   mirror; either way the SHA-256 must match the pin, so this mirror can't change what is built.
+- The `moltenvk-*.bundle` files are the exception: they exist only here. Each is a Git bundle
+  with one commit of a public repository that MoltenVK's build uses; `engines/moltenvk-deps.json`
+  in the Schnitzel repository says which repository and commit. The commit ID shows that the
+  contents are the original's.
 - Each file keeps its own license, as published by its authors (listed per file in
   `inputs.json`). Nothing here is Schnitzel's own work, and nothing here is closed source:
   never Apple's D3DMetal, never any closed part of CrossOver.
